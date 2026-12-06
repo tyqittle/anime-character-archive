@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:06:38.762578+00:00",
+  "generatedAt": "2026-12-06T12:07:24.157233+00:00",
   "notice": "Resource/header/CDN availability audit, NOT a browser rendering or animation guarantee.",
   "total": 819,
   "counts": {
@@ -9,7 +9,7 @@
     "unknown": 0
   },
   "versionsUpdated": [],
-  "elapsedSeconds": 20.75,
+  "elapsedSeconds": 36.57,
   "characters": [
     {
       "id": "c010",
